@@ -36,3 +36,14 @@
     transform: rotate(360deg);
   }
 }
+/* Ẩn nút SOS xuất hiện trong giao diện */
+button:has(span:contains("SOS")),
+button:has(div:contains("SOS")),
+button.sos, .sos {
+  display: none !important;
+}
+
+/* Trường hợp SOS nằm trong thẻ div riêng */
+div:has(> button:has(span:contains("SOS"))) {
+  display: none !important;
+}
